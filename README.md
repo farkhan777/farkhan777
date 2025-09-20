@@ -11,10 +11,10 @@
               ||     ||
 </pre>
 
-My name is Farkhan, I am an Informatics Engineering student. :smile:
+My name is Farkhan :smile:
 
-- 🔭 I’m currently working on NodeJs projects
-- 🌱 I’m currently learning Machine Learning and Backend Engineering
+- 🔭 I’m currently working at PT BCA Finance
+- 🌱 I’m currently learning Network and Cyber Security
 - 💬 Ask me about anything. 
 - ⚡ Fun Fact: I want to learn everything 
 
